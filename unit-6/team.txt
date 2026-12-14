@@ -1,3 +1,3 @@
-Ada: Frontend
-Tunde: Backend
-Zainab: Security
+Ada is a develper, speciality: Frontend
+Tunde is a developer, speciality: Backend
+Zainab is a developer, speciality: Security
