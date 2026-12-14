@@ -1,0 +1,3 @@
+Ada: Frontend
+Tunde: Backend
+Zainab: Security
